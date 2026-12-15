@@ -6,7 +6,7 @@
 
 `insurance-underwriting-service` is responsible for evaluating insurance risks and making underwriting decisions based on submitted insurance applications.
 
-The service determines whether an insurance risk is acceptable and under what conditions an insurer is willing to provide coverage.
+The service determines whether an insurance risk is acceptable and under what conditions an insurer is willing to provide coverage. 
 
 Its primary responsibilities include:
 
